@@ -1,0 +1,26 @@
+8) Data size
+
+CODE:
+
+#include <stdio.h>
+
+int main()
+{
+    int a[8];
+    char b[14];
+    float c[4];
+    char d[6] = "Divya";
+    printf("Int array = %lu bytes\n", sizeof(a));
+    printf("Char array = %lu bytes\n", sizeof(b));
+    printf("Float array = %lu bytes\n", sizeof(c));
+    printf("string array = %lu bytes\n", sizeof(d));
+    
+    return 0;
+}
+
+OUTPUT:
+
+Int array = 32 bytes
+Char array = 14 bytes
+Float array = 16 bytes
+string array = 6 bytes

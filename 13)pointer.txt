@@ -1,0 +1,23 @@
+13)pointer
+
+CODE:
+
+#include <stdio.h>
+
+int main()
+{
+    int a=10;
+    int *p;
+    p=&a;
+    
+    printf("Value of a= %d\n",a);
+    printf("Address of a= %p\n",&a);
+    printf("Pointer value(Address)= %p\n",p);
+    return 0;
+}
+
+OUTPUT:
+
+Value of a= 10
+Address of a= 0x7fff0efc7d94
+Pointer value(Address)= 0x7fff0efc7d94
